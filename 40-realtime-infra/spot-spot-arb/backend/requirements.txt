@@ -2,7 +2,7 @@ fastapi==0.115.6
 uvicorn[standard]==0.34.0
 ccxt==4.5.42
 python-telegram-bot==21.9
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 websockets==14.1
 httpx==0.28.1
 pyjwt==2.15.0
