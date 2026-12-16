@@ -1,5 +1,31 @@
 # Cowork Trading Stack
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+**English summary** · [한국어 본문은 아래에](#한국어)
+
+A hands-on guide to building and operating a real production system solo with AI coding agents (Claude Code and Codex). The case study is a crypto trading stack that has run live for more than six months: exchange wrappers, a real-time arbitrage scanner, and a Rust-accelerated hot path. The patterns carry over to any multi-module system.
+
+What is inside:
+
+| Folder | Contents |
+|---|---|
+| `00-vibe-coding-basics/` | Agent setup, prompting patterns (Plan, Code, Review, Debug), memory with `CLAUDE.md` |
+| `10-foundation-modules/` | Kill switch, circuit breaker, triple-lock live guard, audit log, health monitor, notifier |
+| `20-exchange-wrappers/` | One interface, many exchanges; reconnecting WebSocket stubs |
+| `30-strategy-patterns/` | Strategy modules and how to combine them |
+| `40-realtime-infra/` | Real-time scanner (backend + React frontend) |
+| `50-rust-acceleration/` | Moving a hot path from Python to Rust |
+| `60-ops-runbooks/` | tmux and systemd deployment, Windows vs Linux notes, private git flow, Telegram control |
+| `80-obsidian-vault/`, `99-glossary/`, `ko/` | Notes, glossary, Korean long-form guides |
+
+Safety defaults: every code path that can place an order needs `ENABLED=true`, `DRY_RUN=false` and `LIVE_CONFIRM=true` together, and ships in dry run. This repository is educational and is not financial advice.
+
+Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [MIT](LICENSE).
+
+---
+
+<a id="한국어"></a>
 > 바이브 코딩 입문 가이드 — Claude Code 와 Codex 로 실제 굴러가는 프로덕션 시스템을 만드는 법.
 > 사례 연구는 6 개월 넘게 라이브로 운영 중인 크립토 트레이딩 인프라입니다 (다수의 거래소 래퍼, 실시간 차익 스캐너, Rust 가속 핫패스).
 
